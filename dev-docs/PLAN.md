@@ -109,55 +109,55 @@ Expose database operations to the frontend via Next.js API routes.
 
 ---
 
-### Task 3: App Shell & Transaction Viewer UI
+### Task 3: App Shell & Transaction Viewer UI ✅
 
 Build the full app layout with functional transaction view.
 
-#### 3.1 App Shell Layout
-- [ ] Remove existing demo components (proverbs, weather, moon)
-- [ ] Create header with app title ("Expense Tracker")
-- [ ] Create tab navigation: "Transactions" | "Summary" | "Upload" | "Accounts"
-- [ ] Only "Transactions" tab is active/functional
-- [ ] Other tabs show "Coming soon" placeholder
-- [ ] Hide or remove CopilotKit sidebar for now
+#### 3.1 App Shell Layout ✅
+- [x] Remove existing demo components (proverbs, weather, moon)
+- [x] Create header with app title ("Expense Tracker")
+- [x] Create tab navigation: "Transactions" | "Summary" | "Upload" | "Accounts"
+- [x] Only "Transactions" tab is active/functional
+- [x] Other tabs show "Coming soon" placeholder
+- [x] Hide or remove CopilotKit sidebar for now
 
-**Tests:**
+**Tests:** ✅
 - E2E: App loads without errors
 - E2E: Header and tabs are visible
 - E2E: Clicking disabled tabs shows placeholder message
 
-#### 3.2 Period Selector
-- [ ] Year tabs (derived from transaction data via API)
-- [ ] Month pills with "All" option
-- [ ] Selection updates URL query params and refetches data
+#### 3.2 Period Selector ✅
+- [x] Year tabs (derived from transaction data via API)
+- [x] Month pills with "All" option
+- [x] Selection updates URL query params and refetches data
 
-**Tests:**
+**Tests:** ✅
 - E2E: Years are populated from data
 - E2E: Can switch between years
 - E2E: Can select month, transaction list updates
 
-#### 3.3 Transaction List
-- [ ] Fetch transactions from API on load and filter change
-- [ ] Display table: Date, Description, Category, Subcategory, Amount
-- [ ] Format amounts as Danish locale (1.234,56 kr)
-- [ ] Show total sum at bottom of list
-- [ ] Highlight uncategorized transactions (amber background)
-- [ ] Responsive: table on desktop, cards on mobile
+#### 3.3 Transaction List ✅
+- [x] Fetch transactions from API on load and filter change
+- [x] Display table: Date, Description, Category, Subcategory, Amount
+- [x] Format amounts as Danish locale (1.234,56 kr)
+- [x] Show total sum at bottom of list
+- [x] Highlight uncategorized transactions (amber background)
+- [x] Responsive: table on desktop, cards on mobile
 
-**Tests:**
+**Tests:** ✅
 - E2E: Transactions display on page load
 - E2E: Changing period updates transaction list
 - E2E: Total sum is visible and correct for current filter
 - E2E: Uncategorized rows have distinct styling
 
-#### 3.4 Inline Category Editing
-- [ ] Click category cell → dropdown with category options
-- [ ] Select category → updates subcategory dropdown options
-- [ ] Select subcategory → saves to API
-- [ ] Visual feedback on save (brief highlight)
-- [ ] Dropdown is searchable/filterable
+#### 3.4 Inline Category Editing ✅
+- [x] Click category cell → dropdown with category options
+- [x] Select category → updates subcategory dropdown options
+- [x] Select subcategory → saves to API
+- [x] Visual feedback on save (brief highlight)
+- [x] Dropdown is searchable/filterable
 
-**Tests:**
+**Tests:** ✅
 - E2E: Click category cell opens dropdown
 - E2E: Select category, subcategory options update
 - E2E: Select subcategory, change is saved
@@ -165,15 +165,15 @@ Build the full app layout with functional transaction view.
 
 ---
 
-## Definition of Done (Phase 1)
+## Definition of Done (Phase 1) ✅
 
-- [ ] App starts with full shell visible (header, tabs)
-- [ ] Transaction list displays bootstrapped example data
-- [ ] User can filter by year and month
-- [ ] User can manually change category/subcategory inline
-- [ ] Changes persist to SQLite database
-- [ ] Non-functional tabs show placeholder
-- [ ] All tests passing
+- [x] App starts with full shell visible (header, tabs)
+- [x] Transaction list displays bootstrapped example data
+- [x] User can filter by year and month
+- [x] User can manually change category/subcategory inline
+- [x] Changes persist to SQLite database
+- [x] Non-functional tabs show placeholder
+- [x] All tests passing
 
 ---
 

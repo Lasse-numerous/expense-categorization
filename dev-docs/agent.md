@@ -57,10 +57,12 @@ Refer to [PLAN.md](./PLAN.md) for detailed task breakdown.
 **Phase 1 Progress:**
 - ✅ Task 1.1: SQLite Database Schema (complete)
 - ✅ Task 1.2: CSV Parser (complete)
-- ❌ Task 1.3: Import Logic
-- ❌ Task 1.4: Bootstrap Script
-- ❌ Task 2: Next.js API Routes
-- ❌ Task 3: App Shell & Transaction Viewer UI
+- ✅ Task 1.3: Import Logic (complete)
+- ✅ Task 1.4: Bootstrap Script (complete)
+- ✅ Task 2: Next.js API Routes (complete)
+- ✅ Task 3: App Shell & Transaction Viewer UI (complete)
+
+**Phase 1 Complete!** 🎉
 
 ---
 
