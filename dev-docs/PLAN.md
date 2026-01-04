@@ -85,24 +85,24 @@ Build the SQLite database layer and CSV parsing/import logic in Next.js/TypeScri
 
 ---
 
-### Task 2: Next.js API Routes
+### Task 2: Next.js API Routes ✅
 
 Expose database operations to the frontend via Next.js API routes.
 
-#### 2.1 Read Endpoints
-- [ ] `GET /api/categories` - List categories with subcategories (`src/app/api/categories/route.ts`)
-- [ ] `GET /api/transactions?year=&month=` - Filtered transaction list (`src/app/api/transactions/route.ts`)
-- [ ] `GET /api/years` - List years with transaction data (`src/app/api/years/route.ts`)
+#### 2.1 Read Endpoints ✅
+- [x] `GET /api/categories` - List categories with subcategories (`src/app/api/categories/route.ts`)
+- [x] `GET /api/transactions?year=&month=` - Filtered transaction list (`src/app/api/transactions/route.ts`)
+- [x] `GET /api/years` - List years with transaction data (`src/app/api/years/route.ts`)
 
-**Tests:**
+**Tests:** ✅
 - Unit: Each endpoint returns correct data structure
 - Unit: Transaction filters work correctly (year, month)
 - E2E: Fetch transactions, verify response matches database
 
-#### 2.2 Write Endpoints
-- [ ] `PATCH /api/transactions/[id]` - Update category/subcategory (`src/app/api/transactions/[id]/route.ts`)
+#### 2.2 Write Endpoints ✅
+- [x] `PATCH /api/transactions/[id]` - Update category/subcategory (`src/app/api/transactions/[id]/route.ts`)
 
-**Tests:**
+**Tests:** ✅
 - Unit: Category update persists to database
 - Unit: Returns updated transaction data
 - E2E: Update category via API, verify change persisted
