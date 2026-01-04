@@ -60,26 +60,26 @@ Build the SQLite database layer and CSV parsing/import logic in Next.js/TypeScri
 - Unit: Converts Danish amounts to numbers correctly
 - Unit: Parses dates to Date objects
 
-#### 1.3 Import Logic
-- [ ] Create import module (`src/lib/import.ts`)
-- [ ] Create/lookup account by name (hardcoded "Demo Account" for bootstrap)
-- [ ] Create categories and subcategories from CSV data (upsert logic)
-- [ ] Insert transactions with foreign key references
-- [ ] Skip duplicate transactions (same date + description + amount)
+#### 1.3 Import Logic ✅
+- [x] Create import module (`src/lib/import.ts`)
+- [x] Create/lookup account by name (hardcoded "Demo Account" for bootstrap)
+- [x] Create categories and subcategories from CSV data (upsert logic)
+- [x] Insert transactions with foreign key references
+- [x] Skip duplicate transactions (same date + description + amount)
 
-**Tests:**
+**Tests:** ✅
 - Unit: Categories are created and deduplicated
 - Unit: Subcategories linked to correct parent category
 - Unit: Duplicate transactions are skipped on re-import
 - E2E: Import full example CSV, verify transaction count matches (267 rows)
 
-#### 1.4 Bootstrap Script
-- [ ] Create bootstrap script (`scripts/bootstrap.ts`)
-- [ ] Script runs import on example CSV from dev-docs/
-- [ ] Script is idempotent (can run multiple times safely)
-- [ ] Add `npm run bootstrap` command to package.json
+#### 1.4 Bootstrap Script ✅
+- [x] Create bootstrap script (`scripts/bootstrap.ts`)
+- [x] Script runs import on example CSV from dev-docs/
+- [x] Script is idempotent (can run multiple times safely)
+- [x] Add `npm run bootstrap` command to package.json
 
-**Tests:**
+**Tests:** ✅
 - E2E: Run bootstrap, verify database contains expected data
 - E2E: Run bootstrap twice, verify no duplicates created
 
