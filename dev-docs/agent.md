@@ -94,6 +94,26 @@ Test requirements per task are specified in [PLAN.md](./PLAN.md).
 
 ---
 
+## Workflow
+
+Each subtask should follow this process:
+1. Implement the feature/fix
+2. Write and run tests
+3. Fix any linter errors
+4. **Commit work using conventional commits with scope**
+
+### Commit Format
+
+```
+<type>(<scope>): <description>
+```
+
+**Types:** `feat`, `fix`, `docs`, `style`, `refactor`, `test`, `chore`
+
+**Scopes:** `db`, `csv`, `import`, `api`, `ui`, `test`
+
+---
+
 ## Conventions
 
 - Use absolute paths in terminal commands

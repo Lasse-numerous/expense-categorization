@@ -177,6 +177,30 @@ Build the full app layout with functional transaction view.
 
 ---
 
+## Workflow
+
+Each subtask should follow this process:
+1. Implement the feature/fix
+2. Write and run tests
+3. Fix any linter errors
+4. **Commit work using conventional commits with scope**
+
+### Commit Format
+
+```
+<type>(<scope>): <description>
+
+[optional body]
+
+[optional footer]
+```
+
+**Types:** `feat`, `fix`, `docs`, `style`, `refactor`, `test`, `chore`
+
+**Scopes:** `db`, `csv`, `import`, `api`, `ui`, `test`
+
+---
+
 ## Test Commands
 
 ```bash
