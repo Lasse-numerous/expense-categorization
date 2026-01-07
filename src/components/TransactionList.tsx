@@ -267,3 +267,5 @@ export function TransactionList({ year, month }: TransactionListProps) {
   );
 }
 
+
+

@@ -288,3 +288,5 @@ export function getTransactionCount(accountId?: number): number {
   return (db.prepare('SELECT COUNT(*) as count FROM transactions').get() as { count: number }).count;
 }
 
+
+

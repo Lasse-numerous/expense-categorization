@@ -421,3 +421,5 @@ Try asking:
 | Network error | "Couldn't save changes. Retrying..." | Auto-retry with backoff |
 | AI unavailable | "AI assistant is temporarily unavailable" | Manual categorization still works |
 
+
+
